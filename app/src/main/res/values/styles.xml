@@ -1,9 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
 
-    <style name="TmgSection">
-        <item name="android:textSize">14sp</item>
+    <!-- Text -->
+
+    <style name="TmgTitle" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:textSize">23sp</item>
         <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.03</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+    </style>
+
+    <style name="TmgSection">
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.02</item>
         <item name="android:textColor">?attr/colorOnSurface</item>
     </style>
 
@@ -18,35 +28,110 @@
         <item name="android:textColor">?attr/colorOnSurfaceVariant</item>
     </style>
 
+    <!-- Glass surfaces -->
+
+    <style name="Widget.TMG.Card" parent="Widget.Material3.CardView.Filled">
+        <item name="cardBackgroundColor">?attr/tmgGlass</item>
+        <item name="cardCornerRadius">24dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeColor">?attr/tmgGlassStroke</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="rippleColor">?attr/colorPrimary</item>
+    </style>
+
+    <style name="TmgPillShape" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">999dp</item>
+    </style>
+
+    <style name="Widget.TMG.Toolbar" parent="Widget.Material3.Toolbar">
+        <item name="android:background">@android:color/transparent</item>
+        <item name="titleTextAppearance">@style/TmgTitle</item>
+        <item name="titleTextColor">?attr/colorOnSurface</item>
+        <item name="subtitleTextColor">?attr/colorOnSurfaceVariant</item>
+    </style>
+
+    <style name="Widget.TMG.NavIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">?attr/tmgGlassHighlight</item>
+        <item name="android:width">64dp</item>
+        <item name="android:height">32dp</item>
+        <item name="shapeAppearance">@style/TmgPillShape</item>
+    </style>
+
+    <style name="TmgNavTextActive" parent="TextAppearance.Material3.LabelMedium">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="TmgNavTextInactive" parent="TextAppearance.Material3.LabelMedium">
+        <item name="android:textSize">12sp</item>
+    </style>
+
+    <style name="Widget.TMG.BottomNav" parent="Widget.Material3.BottomNavigationView">
+        <item name="android:background">@drawable/bg_glass_nav</item>
+        <item name="itemIconTint">@color/tmg_nav_item</item>
+        <item name="itemTextColor">@color/tmg_nav_item</item>
+        <item name="itemActiveIndicatorStyle">@style/Widget.TMG.NavIndicator</item>
+        <item name="itemTextAppearanceActive">@style/TmgNavTextActive</item>
+        <item name="itemTextAppearanceInactive">@style/TmgNavTextInactive</item>
+        <item name="labelVisibilityMode">labeled</item>
+        <item name="elevation">0dp</item>
+    </style>
+
+    <!-- Buttons -->
+
     <style name="TmgButton" parent="Widget.Material3.Button">
         <item name="android:textAllCaps">false</item>
-        <item name="android:minHeight">48dp</item>
+        <item name="android:minHeight">52dp</item>
         <item name="android:insetTop">0dp</item>
         <item name="android:insetBottom">0dp</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">?attr/tmgButtonText</item>
+        <item name="android:elevation">0dp</item>
+        <item name="cornerRadius">16dp</item>
+        <item name="backgroundTint">@color/tmg_button_tint</item>
     </style>
 
     <style name="TmgButtonTonal" parent="Widget.Material3.Button.TonalButton">
         <item name="android:textAllCaps">false</item>
-        <item name="android:minHeight">48dp</item>
+        <item name="android:minHeight">52dp</item>
         <item name="android:insetTop">0dp</item>
         <item name="android:insetBottom">0dp</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">?attr/tmgAccent</item>
+        <item name="android:elevation">0dp</item>
+        <item name="cornerRadius">16dp</item>
+        <item name="backgroundTint">@color/tmg_tonal_tint</item>
     </style>
 
     <style name="TmgButtonOutlined" parent="Widget.Material3.Button.OutlinedButton">
         <item name="android:textAllCaps">false</item>
-        <item name="android:minHeight">48dp</item>
+        <item name="android:minHeight">52dp</item>
         <item name="android:insetTop">0dp</item>
         <item name="android:insetBottom">0dp</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">?attr/tmgAccent</item>
+        <item name="android:elevation">0dp</item>
+        <item name="cornerRadius">16dp</item>
+        <item name="backgroundTint">@android:color/transparent</item>
+        <item name="strokeColor">@color/tmg_outlined_stroke</item>
+        <item name="strokeWidth">1dp</item>
     </style>
+
+    <!-- Chips -->
 
     <style name="TmgChip">
         <item name="android:background">@drawable/bg_chip</item>
         <item name="android:paddingStart">12dp</item>
         <item name="android:paddingEnd">12dp</item>
-        <item name="android:paddingTop">6dp</item>
-        <item name="android:paddingBottom">6dp</item>
+        <item name="android:paddingTop">7dp</item>
+        <item name="android:paddingBottom">7dp</item>
         <item name="android:textSize">12sp</item>
-        <item name="android:textColor">?attr/colorOnSurfaceVariant</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">?attr/tmgAccent</item>
     </style>
 
 </resources>

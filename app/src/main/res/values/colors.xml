@@ -1,14 +1,47 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="tmg_primary">#2F7D5D</color>
+    <!-- Turquoise glass palette. -->
+    <color name="tmg_primary">#007C8C</color>
     <color name="tmg_on_primary">#FFFFFF</color>
-    <color name="tmg_primary_container">#B8F0D4</color>
-    <color name="tmg_on_primary_container">#002114</color>
-    <color name="tmg_secondary_container">#D6E8DD</color>
-    <color name="tmg_on_secondary_container">#141F19</color>
-    <color name="tmg_surface_light">#F6FBF7</color>
-    <color name="tmg_surface_dark">#101512</color>
-    <color name="tmg_outline">#6F7A73</color>
-    <color name="tmg_good">#1E7B4F</color>
-    <color name="tmg_bad">#B3261E</color>
+    <color name="tmg_primary_container">#A5F2FA</color>
+    <color name="tmg_on_primary_container">#00343B</color>
+    <color name="tmg_secondary_container">#C7F4FA</color>
+    <color name="tmg_on_secondary_container">#08343C</color>
+    <color name="tmg_surface_light">#EAFBFF</color>
+    <color name="tmg_surface_dark">#06222A</color>
+    <color name="tmg_outline">#5C97A3</color>
+    <color name="tmg_good">#0E9E76</color>
+    <color name="tmg_bad">#D83A57</color>
+
+    <!-- Light frosted glass. -->
+    <color name="tmg_glass_light">#B3FFFFFF</color>
+    <color name="tmg_glass_stroke_light">#CCFFFFFF</color>
+    <color name="tmg_glass_highlight_light">#66FFFFFF</color>
+    <color name="tmg_glass_nav_light">#D9FFFFFF</color>
+    <color name="tmg_accent_light">#005C69</color>
+    <color name="tmg_button_light">#00808F</color>
+    <color name="tmg_button_pressed_light">#006977</color>
+    <color name="tmg_button_disabled_light">#66A7C2C8</color>
+    <color name="tmg_button_text_light">#FFFFFF</color>
+    <color name="tmg_tonal_light">#52A9F2F8</color>
+    <color name="tmg_tonal_pressed_light">#80A9F2F8</color>
+    <color name="tmg_outlined_stroke_light">#99007C8C</color>
+    <color name="tmg_nav_selected_light">#007C8C</color>
+    <color name="tmg_nav_unselected_light">#5E7F88</color>
+
+    <!-- Dark frosted glass. -->
+    <color name="tmg_glass_dark">#1FFFFFFF</color>
+    <color name="tmg_glass_stroke_dark">#3DFFFFFF</color>
+    <color name="tmg_glass_highlight_dark">#29FFFFFF</color>
+    <color name="tmg_glass_nav_dark">#3322D5E8</color>
+    <color name="tmg_accent_dark">#7CF3FB</color>
+    <color name="tmg_button_dark">#2BD9E6</color>
+    <color name="tmg_button_pressed_dark">#1FBECB</color>
+    <color name="tmg_button_disabled_dark">#334E7A85</color>
+    <color name="tmg_button_text_dark">#00343B</color>
+    <color name="tmg_tonal_dark">#3340E0F0</color>
+    <color name="tmg_tonal_pressed_dark">#5540E0F0</color>
+    <color name="tmg_outlined_stroke_dark">#7357DDEB</color>
+    <color name="tmg_nav_selected_dark">#5CEEF7</color>
+    <color name="tmg_nav_unselected_dark">#82A6C6CE</color>
 </resources>

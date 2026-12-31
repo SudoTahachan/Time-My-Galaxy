@@ -6,10 +6,47 @@
         <item name="colorOnPrimary">@color/tmg_on_primary</item>
         <item name="colorPrimaryContainer">@color/tmg_primary_container</item>
         <item name="colorOnPrimaryContainer">@color/tmg_on_primary_container</item>
+        <item name="colorSecondary">#0098A8</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
         <item name="colorSecondaryContainer">@color/tmg_secondary_container</item>
         <item name="colorOnSecondaryContainer">@color/tmg_on_secondary_container</item>
+        <item name="colorTertiary">#0098A8</item>
+        <item name="colorOnTertiary">#FFFFFF</item>
+        <item name="colorTertiaryContainer">@color/tmg_primary_container</item>
+        <item name="colorOnTertiaryContainer">@color/tmg_on_primary_container</item>
         <item name="android:colorBackground">@color/tmg_surface_light</item>
         <item name="colorSurface">@color/tmg_surface_light</item>
+        <item name="colorOnSurface">#03272E</item>
+        <item name="colorSurfaceVariant">#CDF2F7</item>
+        <item name="colorOnSurfaceVariant">#2E5A63</item>
+        <item name="colorOutline">@color/tmg_outline</item>
+        <item name="colorOutlineVariant">#B5E3EA</item>
+        <item name="colorSurfaceContainerLowest">#F6FEFF</item>
+        <item name="colorSurfaceContainerLow">#E6F9FD</item>
+        <item name="colorSurfaceContainer">#DCF5FA</item>
+        <item name="colorSurfaceContainerHigh">#D2F1F6</item>
+        <item name="colorSurfaceContainerHighest">#C8ECF2</item>
+
+        <item name="tmgAmbient">@drawable/bg_ambient_light</item>
+        <item name="tmgGlass">@color/tmg_glass_light</item>
+        <item name="tmgGlassStroke">@color/tmg_glass_stroke_light</item>
+        <item name="tmgGlassHighlight">@color/tmg_glass_highlight_light</item>
+        <item name="tmgAccent">@color/tmg_accent_light</item>
+        <item name="tmgButton">@color/tmg_button_light</item>
+        <item name="tmgButtonPressed">@color/tmg_button_pressed_light</item>
+        <item name="tmgButtonDisabled">@color/tmg_button_disabled_light</item>
+        <item name="tmgButtonText">@color/tmg_button_text_light</item>
+        <item name="tmgTonal">@color/tmg_tonal_light</item>
+        <item name="tmgTonalPressed">@color/tmg_tonal_pressed_light</item>
+        <item name="tmgOutlinedStroke">@color/tmg_outlined_stroke_light</item>
+        <item name="tmgNavSelected">@color/tmg_nav_selected_light</item>
+        <item name="tmgNavUnselected">@color/tmg_nav_unselected_light</item>
+
+        <item name="materialCardViewStyle">@style/Widget.TMG.Card</item>
+        <item name="toolbarStyle">@style/Widget.TMG.Toolbar</item>
+        <item name="bottomNavigationStyle">@style/Widget.TMG.BottomNav</item>
+
+        <item name="android:windowBackground">@drawable/bg_ambient_light</item>
         <item name="android:statusBarColor">@android:color/transparent</item>
         <item name="android:navigationBarColor">@android:color/transparent</item>
         <item name="android:windowLightStatusBar">true</item>
@@ -17,12 +54,51 @@
     </style>
 
     <style name="Theme.TMG.Dark" parent="Theme.Material3.Dark.NoActionBar">
-        <item name="colorPrimary">#8FD9B6</item>
-        <item name="colorOnPrimary">#003824</item>
-        <item name="colorPrimaryContainer">#1B5C43</item>
-        <item name="colorOnPrimaryContainer">#B8F0D4</item>
+        <item name="colorPrimary">#35DDEA</item>
+        <item name="colorOnPrimary">#00343B</item>
+        <item name="colorPrimaryContainer">#0B4E59</item>
+        <item name="colorOnPrimaryContainer">#B7F7FD</item>
+        <item name="colorSecondary">#4FDDEA</item>
+        <item name="colorOnSecondary">#00343B</item>
+        <item name="colorSecondaryContainer">#123F49</item>
+        <item name="colorOnSecondaryContainer">#C9F8FD</item>
+        <item name="colorTertiary">#4FDDEA</item>
+        <item name="colorOnTertiary">#00343B</item>
+        <item name="colorTertiaryContainer">#124B56</item>
+        <item name="colorOnTertiaryContainer">#B7F7FD</item>
         <item name="android:colorBackground">@color/tmg_surface_dark</item>
         <item name="colorSurface">@color/tmg_surface_dark</item>
+        <item name="colorOnSurface">#E6FBFF</item>
+        <item name="colorSurfaceVariant">#123E48</item>
+        <item name="colorOnSurfaceVariant">#A5D3DB</item>
+        <item name="colorOutline">#6AA6B0</item>
+        <item name="colorOutlineVariant">#24525C</item>
+        <item name="colorSurfaceContainerLowest">#04181E</item>
+        <item name="colorSurfaceContainerLow">#0A2A33</item>
+        <item name="colorSurfaceContainer">#0D323C</item>
+        <item name="colorSurfaceContainerHigh">#103A45</item>
+        <item name="colorSurfaceContainerHighest">#14424E</item>
+
+        <item name="tmgAmbient">@drawable/bg_ambient_dark</item>
+        <item name="tmgGlass">@color/tmg_glass_dark</item>
+        <item name="tmgGlassStroke">@color/tmg_glass_stroke_dark</item>
+        <item name="tmgGlassHighlight">@color/tmg_glass_highlight_dark</item>
+        <item name="tmgAccent">@color/tmg_accent_dark</item>
+        <item name="tmgButton">@color/tmg_button_dark</item>
+        <item name="tmgButtonPressed">@color/tmg_button_pressed_dark</item>
+        <item name="tmgButtonDisabled">@color/tmg_button_disabled_dark</item>
+        <item name="tmgButtonText">@color/tmg_button_text_dark</item>
+        <item name="tmgTonal">@color/tmg_tonal_dark</item>
+        <item name="tmgTonalPressed">@color/tmg_tonal_pressed_dark</item>
+        <item name="tmgOutlinedStroke">@color/tmg_outlined_stroke_dark</item>
+        <item name="tmgNavSelected">@color/tmg_nav_selected_dark</item>
+        <item name="tmgNavUnselected">@color/tmg_nav_unselected_dark</item>
+
+        <item name="materialCardViewStyle">@style/Widget.TMG.Card</item>
+        <item name="toolbarStyle">@style/Widget.TMG.Toolbar</item>
+        <item name="bottomNavigationStyle">@style/Widget.TMG.BottomNav</item>
+
+        <item name="android:windowBackground">@drawable/bg_ambient_dark</item>
         <item name="android:statusBarColor">@android:color/transparent</item>
         <item name="android:navigationBarColor">@android:color/transparent</item>
         <item name="android:windowLightStatusBar">false</item>
