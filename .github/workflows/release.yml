@@ -60,9 +60,20 @@ jobs:
         run: |
           set -euo pipefail
           install -d -m 700 "$HOME/.android"
-          printf '%s' "$KEYSTORE_BASE64" | base64 -d > "$HOME/.android/release.keystore"
-          chmod 600 "$HOME/.android/release.keystore"
           key_pass="${KEY_PASSWORD:-$KEYSTORE_PASSWORD}"
+          if [ -z "${KEYSTORE_BASE64:-}" ]; then
+            echo "::warning::KEYSTORE_BASE64 secret is not set; signing with a one-off generated key"
+            key_pass="${key_pass:-tmg-release}"
+            KEY_ALIAS="release"
+            KEYSTORE_PASSWORD="$key_pass"
+            keytool -genkeypair -keystore "$HOME/.android/release.keystore" \
+              -storetype PKCS12 -alias "$KEY_ALIAS" -keyalg RSA -keysize 2048 \
+              -validity 10000 -storepass "$KEYSTORE_PASSWORD" \
+              -keypass "$key_pass" -dname "CN=Time My Galaxy"
+          else
+            printf '%s' "$KEYSTORE_BASE64" | base64 -d > "$HOME/.android/release.keystore"
+          fi
+          chmod 600 "$HOME/.android/release.keystore"
           printf 'storeFile=%s\nalias=%s\npassword=%s\nkeyPassword=%s\n' \
             "$HOME/.android/release.keystore" "$KEY_ALIAS" \
             "$KEYSTORE_PASSWORD" "$key_pass" \
