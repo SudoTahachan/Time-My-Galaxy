@@ -10,6 +10,7 @@ import android.content.SharedPreferences;
 final class Provider {
 
     static final String PREF = "provider";
+    private static final String MIGRATED = "provider-next-default";
     static final String LEGACY_ID = "kernelsu";
     static final String NEXT_ID = "kernelsu-next";
     static final String SAMSUNG_ID = "kernelsu-samsung";
@@ -90,7 +91,14 @@ final class Provider {
     static Provider selected(Context context) {
         SharedPreferences prefs = context.getSharedPreferences("wroot-ui",
                 Context.MODE_PRIVATE);
-        return of(prefs.getString(PREF, LEGACY_ID));
+        if (!prefs.getBoolean(MIGRATED, false)) {
+            // The newest provider is now the default. Move phones that still
+            // carry the old default to KernelSU-Next once; the switch still
+            // turns it back off.
+            prefs.edit().putString(PREF, NEXT_ID).putBoolean(MIGRATED, true).apply();
+            return NEXT;
+        }
+        return of(prefs.getString(PREF, NEXT_ID));
     }
 
     static void select(Context context, Provider provider) {
