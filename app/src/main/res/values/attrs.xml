@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="tmgAmbient" format="reference" />
+    <attr name="tmgGlass" format="color" />
+    <attr name="tmgGlassStroke" format="color" />
+    <attr name="tmgGlassHighlight" format="color" />
+    <attr name="tmgAccent" format="color" />
+    <attr name="tmgButton" format="color" />
+    <attr name="tmgButtonPressed" format="color" />
+    <attr name="tmgButtonDisabled" format="color" />
+    <attr name="tmgButtonText" format="color" />
+    <attr name="tmgTonal" format="color" />
+    <attr name="tmgTonalPressed" format="color" />
+    <attr name="tmgOutlinedStroke" format="color" />
+    <attr name="tmgNavSelected" format="color" />
+    <attr name="tmgNavUnselected" format="color" />
+</resources>
